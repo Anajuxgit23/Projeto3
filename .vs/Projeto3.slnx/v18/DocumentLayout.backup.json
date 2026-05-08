@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\3mtec\\Desktop\\Projeto3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{91DFD0E3-D917-4F98-BE88-9350C99F51EC}|Projeto3\\Projeto3.csproj|c:\\users\\3mtec\\desktop\\projeto3\\projeto3\\models\\colaborador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91DFD0E3-D917-4F98-BE88-9350C99F51EC}|Projeto3\\Projeto3.csproj|solutionrelative:projeto3\\models\\colaborador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91DFD0E3-D917-4F98-BE88-9350C99F51EC}|Projeto3\\Projeto3.csproj|c:\\users\\3mtec\\desktop\\projeto3\\projeto3\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91DFD0E3-D917-4F98-BE88-9350C99F51EC}|Projeto3\\Projeto3.csproj|solutionrelative:projeto3\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{91DFD0E3-D917-4F98-BE88-9350C99F51EC}|Projeto3\\Projeto3.csproj|c:\\users\\3mtec\\desktop\\projeto3\\projeto3\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{91DFD0E3-D917-4F98-BE88-9350C99F51EC}|Projeto3\\Projeto3.csproj|solutionrelative:projeto3\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Colaborador.cs",
+              "DocumentMoniker": "C:\\Users\\3mtec\\Desktop\\Projeto3\\Projeto3\\Models\\Colaborador.cs",
+              "RelativeDocumentMoniker": "Projeto3\\Models\\Colaborador.cs",
+              "ToolTip": "C:\\Users\\3mtec\\Desktop\\Projeto3\\Projeto3\\Models\\Colaborador.cs",
+              "RelativeToolTip": "Projeto3\\Models\\Colaborador.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwCYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T13:21:16.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\3mtec\\Desktop\\Projeto3\\Projeto3\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "Projeto3\\Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\3mtec\\Desktop\\Projeto3\\Projeto3\\Models\\Cliente.cs",
+              "RelativeToolTip": "Projeto3\\Models\\Cliente.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAUwCwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-08T12:17:38.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\3mtec\\Desktop\\Projeto3\\Projeto3\\appsettings.json",
+              "RelativeDocumentMoniker": "Projeto3\\appsettings.json",
+              "ToolTip": "C:\\Users\\3mtec\\Desktop\\Projeto3\\Projeto3\\appsettings.json",
+              "RelativeToolTip": "Projeto3\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-08T12:15:05.58Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
